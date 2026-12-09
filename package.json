@@ -1,0 +1,26 @@
+{
+  "name": "market-insight",
+  "version": "1.0.0",
+  "description": "Market Insight - Stock Analysis Platform",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd . && python main.py",
+    "dev:frontend": "cd frontend && npm run dev",
+    "install:all": "cd frontend && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  },
+  "contributors": [
+    {
+      "name": "Saubhik Dey",
+      "url": "https://github.com/Saubhik998"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Saubhik998/MarketInsight.git"
+  },
+  "homepage": "https://github.com/Saubhik998/MarketInsight",
+  "license": "GPL-3.0-only"
+}

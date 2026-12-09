@@ -1,7 +1,5 @@
 # Market Insight
 
-[![License](https://img.shields.io/github/license/Saubhik998/MarketInsight)](https://github.com/Saubhik998/MarketInsight/blob/main/LICENSE) [![Stars](https://img.shields.io/github/stars/Saubhik998/MarketInsight)](https://github.com/Saubhik998/MarketInsight)
-
 Maintained by **Saubhik Dey** ([Saubhik998](https://github.com/Saubhik998)).
 
 An AI-powered stock market analysis platform that provides comprehensive financial data and intelligent insights through a conversational interface.
